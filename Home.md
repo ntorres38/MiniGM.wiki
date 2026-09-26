@@ -21,7 +21,7 @@ A small, movable, scalable GM panel for **WoW 3.3.5a on AzerothCore** — HUD bu
 
 ## Quick install
 
-1. Download `MiniGM-Addon-<version>.zip` from [Releases](https://github.com/ntorres38/MiniGM/releases) — the one with **Addon** in the name, not "Source code".
+1. Download `MiniGM-Addon-<version>.zip` from the [latest release](https://github.com/ntorres38/MiniGM/releases/latest) — the one with **Addon** in the name, not "Source code".
 2. Drag the `MiniGM` folder inside it into `Interface\AddOns\`.
 3. Restart the client. Type `/mgm`.
 
